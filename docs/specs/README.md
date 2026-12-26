@@ -1,6 +1,6 @@
 # Model architecture contract
 
-Last updated: 2026-11-10
+Last updated: 2026-12-26
 
 Status: planned; all interfaces below are intended behavior.
 
@@ -15,9 +15,11 @@ Status: planned; all interfaces below are intended behavior.
   compatibility; it does not restore optimizer or data-loader state.
 - Consumers can supply external training loops, inference runtimes and probes.
 
+[Five model sizes](family.md) · [Model discovery and prior art](decision-model.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
+
 ## First implementation and acceptance
 
-- [ ] Implement one tiny dense decoder model with a documented configuration.
+- [ ] Implement the lab-300m dense reference with a documented configuration.
 - [ ] Verify shapes, causal masking, numerical behavior and cache equivalence.
 - [ ] Prove seeded construction and a bounded CPU forward/generation example.
 - [ ] Round-trip weights/config and load them from a separately installed consumer.
