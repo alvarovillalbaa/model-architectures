@@ -12,7 +12,7 @@ consumers can use independently.
 **Status: planned.** This repository owns requirements, target interfaces and
 source lineage. It has no implemented model, Python package or training engine.
 
-[Five model sizes](docs/specs/family.md) · [Model discovery and prior art](docs/specs/decision-model.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
+[Five model sizes](docs/specs/family.md) · [Model discovery and prior art](docs/specs/decision-model.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/training-factory/README.md)
 
 ## Independent consumer and contract
 
