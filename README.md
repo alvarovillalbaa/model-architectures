@@ -23,7 +23,7 @@ weight-format compatibility. A consumer need not install a pretraining trainer.
 
 [Specification and acceptance](docs/specs/README.md) ·
 [Model-family blueprint](docs/specs/blueprint.md) ·
-[Source lineage](docs/sources/lineage.json)
+[Source lineage](docs/provenance/lineage.json)
 
 Model-pretraining owns optimization, data iteration, training-state resume and
 base-model export orchestration. Model-posttraining owns adaptation. Model-serving
@@ -37,3 +37,5 @@ compatible releases but is never required by this product.
 MIT covers authored documentation. External weights, code and datasets retain
 their terms. No GPU use, model execution, recovered implementation or scientific
 result is established by this planned home.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
